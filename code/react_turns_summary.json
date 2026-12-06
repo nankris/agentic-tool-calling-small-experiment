@@ -1,0 +1,22 @@
+{
+ "runs": 36,
+ "correct": 35,
+ "by_turn": {
+  "1": {
+   "n": 36,
+   "mean_prompt_tokens": 609.9
+  },
+  "2": {
+   "n": 36,
+   "mean_prompt_tokens": 729.5
+  },
+  "3": {
+   "n": 24,
+   "mean_prompt_tokens": 824.8
+  },
+  "4": {
+   "n": 6,
+   "mean_prompt_tokens": 872.8
+  }
+ }
+}

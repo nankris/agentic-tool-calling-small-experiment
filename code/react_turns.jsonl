@@ -1,0 +1,36 @@
+{"task_id": "task_s1", "run": 1, "correct": true, "prompt_tokens_by_turn": [596, 669], "model_calls": 2}
+{"task_id": "task_s1", "run": 2, "correct": true, "prompt_tokens_by_turn": [596, 669], "model_calls": 2}
+{"task_id": "task_s1", "run": 3, "correct": true, "prompt_tokens_by_turn": [596, 669], "model_calls": 2}
+{"task_id": "task_s2", "run": 1, "correct": true, "prompt_tokens_by_turn": [595, 681], "model_calls": 2}
+{"task_id": "task_s2", "run": 2, "correct": true, "prompt_tokens_by_turn": [595, 681], "model_calls": 2}
+{"task_id": "task_s2", "run": 3, "correct": true, "prompt_tokens_by_turn": [595, 681], "model_calls": 2}
+{"task_id": "task_s3", "run": 1, "correct": true, "prompt_tokens_by_turn": [600, 652], "model_calls": 2}
+{"task_id": "task_s3", "run": 2, "correct": true, "prompt_tokens_by_turn": [600, 652], "model_calls": 2}
+{"task_id": "task_s3", "run": 3, "correct": true, "prompt_tokens_by_turn": [600, 652], "model_calls": 2}
+{"task_id": "task_s4", "run": 1, "correct": true, "prompt_tokens_by_turn": [597, 687], "model_calls": 2}
+{"task_id": "task_s4", "run": 2, "correct": true, "prompt_tokens_by_turn": [597, 687], "model_calls": 2}
+{"task_id": "task_s4", "run": 3, "correct": true, "prompt_tokens_by_turn": [597, 687], "model_calls": 2}
+{"task_id": "task_m1", "run": 1, "correct": true, "prompt_tokens_by_turn": [609, 747, 802], "model_calls": 3}
+{"task_id": "task_m1", "run": 2, "correct": true, "prompt_tokens_by_turn": [609, 747, 802], "model_calls": 3}
+{"task_id": "task_m1", "run": 3, "correct": true, "prompt_tokens_by_turn": [609, 747, 802], "model_calls": 3}
+{"task_id": "task_m2", "run": 1, "correct": true, "prompt_tokens_by_turn": [607, 743, 799], "model_calls": 3}
+{"task_id": "task_m2", "run": 2, "correct": true, "prompt_tokens_by_turn": [607, 743, 799], "model_calls": 3}
+{"task_id": "task_m2", "run": 3, "correct": true, "prompt_tokens_by_turn": [607, 743, 799], "model_calls": 3}
+{"task_id": "task_m3", "run": 1, "correct": true, "prompt_tokens_by_turn": [614, 753, 823], "model_calls": 3}
+{"task_id": "task_m3", "run": 2, "correct": true, "prompt_tokens_by_turn": [614, 753, 807], "model_calls": 3}
+{"task_id": "task_m3", "run": 3, "correct": true, "prompt_tokens_by_turn": [614, 753, 805], "model_calls": 3}
+{"task_id": "task_m4", "run": 1, "correct": true, "prompt_tokens_by_turn": [611, 779, 828], "model_calls": 3}
+{"task_id": "task_m4", "run": 2, "correct": true, "prompt_tokens_by_turn": [611, 779, 828], "model_calls": 3}
+{"task_id": "task_m4", "run": 3, "correct": true, "prompt_tokens_by_turn": [611, 779, 828], "model_calls": 3}
+{"task_id": "task_c1", "run": 1, "correct": true, "prompt_tokens_by_turn": [623, 709, 794, 844], "model_calls": 4}
+{"task_id": "task_c1", "run": 2, "correct": true, "prompt_tokens_by_turn": [623, 785, 835], "model_calls": 3}
+{"task_id": "task_c1", "run": 3, "correct": true, "prompt_tokens_by_turn": [623, 709, 794, 844], "model_calls": 4}
+{"task_id": "task_c2", "run": 1, "correct": true, "prompt_tokens_by_turn": [624, 712, 882, 934], "model_calls": 4}
+{"task_id": "task_c2", "run": 2, "correct": true, "prompt_tokens_by_turn": [624, 697, 791, 848], "model_calls": 4}
+{"task_id": "task_c2", "run": 3, "correct": true, "prompt_tokens_by_turn": [624, 714, 808, 907], "model_calls": 4}
+{"task_id": "task_c3", "run": 1, "correct": true, "prompt_tokens_by_turn": [625, 854, 903], "model_calls": 3}
+{"task_id": "task_c3", "run": 2, "correct": true, "prompt_tokens_by_turn": [625, 855, 904], "model_calls": 3}
+{"task_id": "task_c3", "run": 3, "correct": true, "prompt_tokens_by_turn": [625, 799, 848], "model_calls": 3}
+{"task_id": "task_c4", "run": 1, "correct": true, "prompt_tokens_by_turn": [618, 801, 852], "model_calls": 3}
+{"task_id": "task_c4", "run": 2, "correct": false, "prompt_tokens_by_turn": [618, 801, 852], "model_calls": 3}
+{"task_id": "task_c4", "run": 3, "correct": true, "prompt_tokens_by_turn": [618, 693, 809, 860], "model_calls": 4}
